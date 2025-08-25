@@ -265,3 +265,20 @@ def find_duplicates(lst):
 
 months = ['may','july','july','sep','may','jan','oct','nov','oct']
 find_duplicates(months)
+
+#Write a function to merge two dictionaries. If they have the same keys, sum the values.
+def dict_merge (apple,pine):
+    fruit=apple.copy()
+    for key,value in pine.items():
+        if key in fruit:
+           fruit [key]+=value
+        else:
+           fruit [key]=value
+    print(fruit)
+
+   
+
+    
+butter={5:10,6:12,7:14,8:16,9:18}
+fly={5:15,4:12,3:9,2:6,1:3}
+dict_merge(butter,fly)
